@@ -1,0 +1,11 @@
+<configuration>
+    <reportName>Automation Test Report</reportName>
+    <theme>standard</theme>
+    <encoding>utf-8</encoding>
+    <protocol>https</protocol>
+    <documentTitle>Automation Execution Report</documentTitle>
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+    <timelineEnabled>true</timelineEnabled>
+    <chartVisibilityOnOpen>true</chartVisibilityOnOpen>
+    <reportHeadline>Test Results</reportHeadline>
+</configuration>
